@@ -1,0 +1,29 @@
+# How this repo came about
+
+## 1. The original session
+
+An earlier session wrote the rules up as a repo titled `//RULES//` (commit `fc39b33`) containing:
+`README.md`, `BUILD_RULES.md`, `CONVERSATION.md`, `brand/` (shared stylesheet and wordmark list), `handoff/odin_work.ts` and `reports/brand-rollout.xlsx`.
+That session could push only to repos that already existed, so it asked for an empty private repo named `RULES` (GitHub doesn't allow slashes in names). In the same work it set the ™ rule to the exact size and position used on the live site.
+
+## 2. Creating the GitHub repo (2026-11-05)
+
+- **Request:** finish what the earlier session started.
+- **Done:** `InfinitumCorp/RULES` was created on GitHub as a private repo, left empty (no README, .gitignore or license).
+
+## 3. Rebuilding the contents (2026-11-05)
+
+- **Request:** the original commit `fc39b33` wasn't in any session on this computer, so rebuild the repo here.
+- **Done:** every file was rewritten from the live Infinitum site build:
+  - colors, fonts, type scale and the ™ rule from `assets/one-page.css`;
+  - the wordmark list from the product catalog on the homepage (21 products plus 17 military editions);
+  - the ODIN° layers and products from the ODIN° page build;
+  - security headers and URL rules from `vercel.json`.
+- These files replace `fc39b33`. They aren't a byte-for-byte copy of it.
+
+## Open items
+
+1. **Cloudflare.** The live site is currently set up for Vercel (`vercel.json`). Under these rules, hosting moves to Cloudflare Pages, connected to the site's GitHub repo.
+2. **One repo per build.** The site and the product builds don't have their own InfinitumCorp repos yet. Create them and push each build.
+3. **Rollout.** Work through [`reports/brand-rollout.xlsx`](reports/brand-rollout.xlsx) and confirm every product page uses the wordmark, ™ markup and shared stylesheet.
+4. **Original commit.** If the session that made `fc39b33` is found, compare its files with these and merge anything that's missing.
