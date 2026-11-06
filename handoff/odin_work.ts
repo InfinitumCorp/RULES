@@ -75,7 +75,7 @@ export const ODIN_LAYERS: readonly OdinLayer[] = [
     purpose: 'Plan faster than the adversary',
     products: [
       { slug: 'scalus', wordmark: 'SCALVS.ai', role: 'AI agents that draft courses of action' },
-      { slug: 'cndctr', wordmark: ':\\RCHTCT\\', role: 'Tasking and orchestration with commander approval' },
+      { slug: 'architct', wordmark: ':\\ARCHITCT\\', role: 'Tasking and orchestration with commander approval' },
     ],
   },
   {
