@@ -5,7 +5,7 @@ Source: the product catalog on the live Infinitum site.
 
 | Wordmark | Spoken as | Category | Type | Page |
 |---|---|---|---|---|
-| `:\ARCHITECT\` | Architect | AI & automation | AI coding & execution workspace | `/products/cndctr` |
+| `:\ARCHITECT\` | Architect | AI & automation | AI coding & execution workspace | `/products/architect` |
 | `SCALVS.ai` | Scalus | AI & automation | AI workforce platform | `/products/scalus` |
 | `Flower` | | Autonomous & physical systems | Smart base station for POLLEN | `/products/flower` |
 | `DAEMON` | | Autonomous & physical systems | Autonomous aircraft family | `/products/daemon` |
