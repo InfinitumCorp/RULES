@@ -42,7 +42,7 @@ See [`brand/infinitum.css`](brand/infinitum.css) for the shared stylesheet.
 
 ## 4. Wordmarks and ™
 
-- **Every product name is written exactly as its wordmark**, including the symbols. See [`brand/wordmarks.md`](brand/wordmarks.md) for the full list: `/CNDCTR/`, `SCALVS.ai`, `ÆTHER`, `E(O)N`, `VEIL</>`, `>_ARGUS`, `ei·det·ic`, `[HRVST]`, `METATRON¹⁰⁰`, `+SPCTR`, `#THRONE`, `Cumulus://Cloud`, `ODIN°` and the rest.
+- **Every product name is written exactly as its wordmark**, including the symbols. See [`brand/wordmarks.md`](brand/wordmarks.md) for the full list: `:\ARCHITCT\`, `SCALVS.ai`, `ÆTHER`, `E(O)N`, `VEIL</>`, `>_ARGUS`, `ei·det·ic`, `[HRVST]`, `METATRON¹⁰⁰`, `+SPCTR`, `#THRONE`, `Cumulus://Cloud`, `ODIN°` and the rest.
 - **Every wordmark carries ™** in headings, product rows, navigation lists and the footer.
 - The slogan **"AI-powered. Blockchain-governed."** carries ™ wherever it appears as a tagline.
 - **™ markup** is always `<sup class="tm">™</sup>`, placed directly after the wordmark with no space.
