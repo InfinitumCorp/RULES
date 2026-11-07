@@ -72,12 +72,43 @@ See [`brand/infinitum.css`](brand/infinitum.css) for the shared stylesheet.
 - Every repo starts with a README that states what the build is, how to run it and where it is deployed.
 - Don't mix builds in one repo, and don't keep a build only on one machine or in one chat session.
 
-## 6. GitHub + Cloudflare
+## 6. GitHub + Cloudflare + Supabase
 
-- **Source of truth: GitHub** (`github.com/InfinitumCorp/<repo>`). Every change is committed and pushed.
-- **Hosting: Cloudflare** (Pages for static sites, Workers for anything with server logic), connected to the GitHub repo so a push to `main` deploys.
+The stack for every product:
+
+| Layer | Service |
+|---|---|
+| Source code | **GitHub**: `github.com/InfinitumCorp/<repo>`. Every change is committed and pushed. |
+| Domains, DNS and hosting | **Cloudflare**: every product domain is on the Cloudflare account, using Workers (static assets for sites, Worker code for server logic), connected to the GitHub repo so a push to `main` deploys |
+| Backend | **Supabase**: Postgres, auth, storage and edge functions, all in the `Infinitum Corp` project (ref `ivqiskeziohbbtkcvlun`, region `eu-west-1`) |
+
+### Product domains (Cloudflare)
+
+| Domain | Product |
+|---|---|
+| `cndctr.app` | `:\ARCHITECT\` (domain still carries the old /CNDCTR/ name) |
+| `scalvs.app` | `SCALVS.ai` |
+| `cumuluscloud.app` | `Cumulus://Cloud` (exchange and mail) |
+| `firmwallet.app` | `FIRM Wallet` |
+| `firmnetwork.app` | `Firmament Network` / FIRM |
+| `infinitumfabric.app` | `FABRIC` |
+| `infinitumveil.app` | `VEIL</>` browser |
+| `infinitumveilvpn.app` | `VEIL</>` VPN |
+
+The other products don't have a domain on Cloudflare yet. That includes `ÆTHER`, `E(O)N`, `ODIN°`, `[HRVST]`, `ei·det·ic`, `>_ARGUS` and `METATRON¹⁰⁰`, and also `theinfinitumcorporation.com`. When a domain is added, register it in Cloudflare and add it to this table.
+
+### Backend rules
+
+- Every product uses the shared Supabase project. Keep each product's tables in its own schema (for example `fabric`, `aether`, `cumulus`), with row-level security on every table.
+- The browser gets only the Supabase URL and the publishable (anon) key. The service-role key lives only in Cloudflare Worker secrets or Supabase edge-function secrets.
+- Schema changes go in as migrations committed to the product's repo (`supabase/migrations/`), never as manual edits.
+- ODIN° and `MIL` data never goes in the shared project's public schemas.
 - Static sites keep the same security headers the current site uses: `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: DENY`, plus clean URLs without a trailing slash.
-- Keep secrets out of the repo. Put them in Cloudflare environment variables or GitHub secrets.
+- Keep secrets out of the repo. Put them in Cloudflare Worker secrets, Supabase secrets or GitHub secrets.
+
+### Still to move (as of 2026-11-07)
+
+These repos still have a `vercel.json` and need to move to Cloudflare Workers: `aleph-pr`, `cumulus-exchange`, `cumulus-mail`, `infinitum-revenue`, `odin-daemon`, `prpgnd`, `vyral-london`, `william-aaron-turner`, and the main Infinitum site build. Already on Cloudflare (`wrangler` config): `capital-chronicles`, `williamaaronturner-redesign`, `infinitum-academy`, `eon`, `odin`. Already on Supabase: `cumulus-exchange`, `cumulus-mail`, `infinitum-nexus`, `infinitum-revenue`.
 
 ## 7. Permissions
 
