@@ -94,8 +94,7 @@ The stack for every product:
 | `infinitumfabric.app` | `FABRIC` |
 | `infinitumveil.app` | `VEIL</>` browser |
 | `infinitumveilvpn.app` | `VEIL</>` VPN |
-
-`METATRON¹⁰⁰`'s canonical domain is `mttrn.app`. It is registered, but it is not on Cloudflare yet, so add it to the table once its zone is active. The code already uses it.
+| `mttrn.app` | `METATRON¹⁰⁰` |
 
 The other products don't have a domain on Cloudflare yet. That includes `ÆTHER`, `E(O)N`, `ODIN°`, `[HRVST]`, `ei·det·ic` and `>_ARGUS`, and also `theinfinitumcorporation.com`. When a domain is added, register it in Cloudflare and add it to this table.
 
