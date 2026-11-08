@@ -95,7 +95,9 @@ The stack for every product:
 | `infinitumveil.app` | `VEIL</>` browser |
 | `infinitumveilvpn.app` | `VEIL</>` VPN |
 
-The other products don't have a domain on Cloudflare yet. That includes `ÆTHER`, `E(O)N`, `ODIN°`, `[HRVST]`, `ei·det·ic`, `>_ARGUS` and `METATRON¹⁰⁰`, and also `theinfinitumcorporation.com`. When a domain is added, register it in Cloudflare and add it to this table.
+`METATRON¹⁰⁰`'s canonical domain is `mttrn.app`. It is registered, but it is not on Cloudflare yet, so add it to the table once its zone is active. The code already uses it.
+
+The other products don't have a domain on Cloudflare yet. That includes `ÆTHER`, `E(O)N`, `ODIN°`, `[HRVST]`, `ei·det·ic` and `>_ARGUS`, and also `theinfinitumcorporation.com`. When a domain is added, register it in Cloudflare and add it to this table.
 
 ### Backend rules
 
