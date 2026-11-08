@@ -86,7 +86,7 @@ The stack for every product:
 
 | Domain | Product |
 |---|---|
-| `cndctr.app` | `:\ARCHITECT\` (domain still carries the old /CNDCTR/ name) |
+| `rchtch.app` | `:\ARCHITECT\` |
 | `scalvs.app` | `SCALVS.ai` |
 | `cumuluscloud.app` | `Cumulus://Cloud` (exchange and mail) |
 | `firmwallet.app` | `FIRM Wallet` |
