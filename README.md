@@ -9,7 +9,7 @@ The build rules for every Infinitum Corporation project.
 3. **Colors:** paper `#ffffff`, ink `#111820`, muted `#52606b`, line `#d6dce1`, accent `#2454dd`. Nothing else.
 4. **Wordmarks:** every product is written exactly as its wordmark and carries ™ as `<sup class="tm">™</sup>` at `.38em`, superscript, `line-height: 0`.
 5. **One repo per build:** each build gets its own private repo under `InfinitumCorp`.
-6. **GitHub + Cloudflare:** GitHub is the source of truth, and Cloudflare deploys from it.
+6. **GitHub + Cloudflare + Supabase:** GitHub holds the code, Cloudflare holds every product domain and hosts the products, and Supabase is the backend.
 7. **Permissions:** agents build, commit and push. People approve repo creation, production deploys, DNS and anything that publishes or uses credentials.
 
 The full rules are in [`BUILD_RULES.md`](BUILD_RULES.md).
@@ -18,7 +18,7 @@ The full rules are in [`BUILD_RULES.md`](BUILD_RULES.md).
 
 | Path | What it is |
 |---|---|
-| [`BUILD_RULES.md`](BUILD_RULES.md) | The full rules: style, fonts, colors, wordmarks and ™, repos, GitHub + Cloudflare, permissions |
+| [`BUILD_RULES.md`](BUILD_RULES.md) | The full rules: style, fonts, colors, wordmarks and ™, repos, GitHub + Cloudflare + Supabase and product domains, permissions |
 | [`CONVERSATION.md`](CONVERSATION.md) | How this repo came about, request by request, plus the open items |
 | [`brand/infinitum.css`](brand/infinitum.css) | Shared stylesheet: tokens, type, ™, focus and motion rules |
 | [`brand/wordmarks.md`](brand/wordmarks.md) | Every product wordmark, its category and its page |

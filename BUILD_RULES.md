@@ -42,7 +42,7 @@ See [`brand/infinitum.css`](brand/infinitum.css) for the shared stylesheet.
 
 ## 4. Wordmarks and ™
 
-- **Every product name is written exactly as its wordmark**, including the symbols. See [`brand/wordmarks.md`](brand/wordmarks.md) for the full list: `:\ARCHITCT\`, `SCALVS.ai`, `ÆTHER`, `E(O)N`, `VEIL</>`, `>_ARGUS`, `ei·det·ic`, `[HRVST]`, `METATRON¹⁰⁰`, `+SPCTR`, `#THRONE`, `Cumulus://Cloud`, `ODIN°` and the rest.
+- **Every product name is written exactly as its wordmark**, including the symbols. See [`brand/wordmarks.md`](brand/wordmarks.md) for the full list: `:\ARCHITECT\`, `SCALVS.ai`, `ÆTHER`, `E(O)N`, `VEIL</>`, `>_ARGUS`, `ei·det·ic`, `[HRVST]`, `METATRON¹⁰⁰`, `+SPCTR`, `#THRONE`, `Cumulus://Cloud`, `ODIN°` and the rest.
 - **Every wordmark carries ™** in headings, product rows, navigation lists and the footer.
 - The slogan **"AI-powered. Blockchain-governed."** carries ™ wherever it appears as a tagline.
 - **™ markup** is always `<sup class="tm">™</sup>`, placed directly after the wordmark with no space.
@@ -72,12 +72,45 @@ See [`brand/infinitum.css`](brand/infinitum.css) for the shared stylesheet.
 - Every repo starts with a README that states what the build is, how to run it and where it is deployed.
 - Don't mix builds in one repo, and don't keep a build only on one machine or in one chat session.
 
-## 6. GitHub + Cloudflare
+## 6. GitHub + Cloudflare + Supabase
 
-- **Source of truth: GitHub** (`github.com/InfinitumCorp/<repo>`). Every change is committed and pushed.
-- **Hosting: Cloudflare** (Pages for static sites, Workers for anything with server logic), connected to the GitHub repo so a push to `main` deploys.
+The stack for every product:
+
+| Layer | Service |
+|---|---|
+| Source code | **GitHub**: `github.com/InfinitumCorp/<repo>`. Every change is committed and pushed. |
+| Domains, DNS and hosting | **Cloudflare**: every product domain is on the Cloudflare account, using Workers (static assets for sites, Worker code for server logic), connected to the GitHub repo so a push to `main` deploys |
+| Backend | **Supabase**: Postgres, auth, storage and edge functions, all in the `Infinitum Corp` project (ref `ivqiskeziohbbtkcvlun`, region `eu-west-1`) |
+
+### Product domains (Cloudflare)
+
+| Domain | Product |
+|---|---|
+| `rchtch.app` | `:\ARCHITECT\` |
+| `scalvs.app` | `SCALVS.ai` |
+| `cumuluscloud.app` | `Cumulus://Cloud` (exchange and mail) |
+| `firmwallet.app` | `FIRM Wallet` |
+| `firmnetwork.app` | `Firmament Network` / FIRM |
+| `infinitumfabric.app` | `FABRIC` |
+| `infinitumveil.app` | `VEIL</>` browser |
+| `infinitumveilvpn.app` | `VEIL</>` VPN |
+
+`METATRON¹⁰⁰`'s canonical domain is `mttrn.app`. It is registered, but it is not on Cloudflare yet, so add it to the table once its zone is active. The code already uses it.
+
+The other products don't have a domain on Cloudflare yet. That includes `ÆTHER`, `E(O)N`, `ODIN°`, `[HRVST]`, `ei·det·ic` and `>_ARGUS`, and also `theinfinitumcorporation.com`. When a domain is added, register it in Cloudflare and add it to this table.
+
+### Backend rules
+
+- Every product uses the shared Supabase project. Keep each product's tables in its own schema (for example `fabric`, `aether`, `cumulus`), with row-level security on every table.
+- The browser gets only the Supabase URL and the publishable (anon) key. The service-role key lives only in Cloudflare Worker secrets or Supabase edge-function secrets.
+- Schema changes go in as migrations committed to the product's repo (`supabase/migrations/`), never as manual edits.
+- ODIN° and `MIL` data never goes in the shared project's public schemas.
 - Static sites keep the same security headers the current site uses: `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: DENY`, plus clean URLs without a trailing slash.
-- Keep secrets out of the repo. Put them in Cloudflare environment variables or GitHub secrets.
+- Keep secrets out of the repo. Put them in Cloudflare Worker secrets, Supabase secrets or GitHub secrets.
+
+### Still to move (as of 2026-11-07)
+
+These repos still have a `vercel.json` and need to move to Cloudflare Workers: `aleph-pr`, `cumulus-exchange`, `cumulus-mail`, `infinitum-revenue`, `odin-daemon`, `prpgnd`, `vyral-london`, `william-aaron-turner`, and the main Infinitum site build. Already on Cloudflare (`wrangler` config): `capital-chronicles`, `williamaaronturner-redesign`, `infinitum-academy`, `eon`, `odin`. Already on Supabase: `cumulus-exchange`, `cumulus-mail`, `infinitum-nexus`, `infinitum-revenue`.
 
 ## 7. Permissions
 

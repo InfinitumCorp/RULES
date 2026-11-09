@@ -5,7 +5,7 @@ Source: the product catalog on the live Infinitum site.
 
 | Wordmark | Spoken as | Category | Type | Page |
 |---|---|---|---|---|
-| `:\ARCHITCT\` | Architect | AI & automation | AI coding & execution workspace | `/products/cndctr` |
+| `:\ARCHITECT\` | Architect | AI & automation | AI coding & execution workspace | `/products/architect` |
 | `SCALVS.ai` | Scalus | AI & automation | AI workforce platform | `/products/scalus` |
 | `Flower` | | Autonomous & physical systems | Smart base station for POLLEN | `/products/flower` |
 | `DAEMON` | | Autonomous & physical systems | Autonomous aircraft family | `/products/daemon` |
@@ -31,7 +31,7 @@ Source: the product catalog on the live Infinitum site.
 ## Military editions
 
 Add ` MIL` after the wordmark. The ™ stays right after the wordmark, before ` MIL`:
-`>_ARGUS™ MIL`, `POLLEN™ MIL`, `Flower™ MIL`, `ORBIS™ MIL`, `DAEMON™ MIL`, `[HRVST]™ MIL`, `+SPCTR™ MIL`, `ei·det·ic™ MIL`, `SCALVS.ai™ MIL`, `:\ARCHITCT\™ MIL`, `ÆTHER™ MIL`, `FABRIC™ MIL`, `E(O)N™ MIL`, `SLUG™ MIL`, `Cumulus://Cloud™ MIL`, `Firmament Network™ MIL`, `#THRONE™ MIL`.
+`>_ARGUS™ MIL`, `POLLEN™ MIL`, `Flower™ MIL`, `ORBIS™ MIL`, `DAEMON™ MIL`, `[HRVST]™ MIL`, `+SPCTR™ MIL`, `ei·det·ic™ MIL`, `SCALVS.ai™ MIL`, `:\ARCHITECT\™ MIL`, `ÆTHER™ MIL`, `FABRIC™ MIL`, `E(O)N™ MIL`, `SLUG™ MIL`, `Cumulus://Cloud™ MIL`, `Firmament Network™ MIL`, `#THRONE™ MIL`.
 
 ## In HTML
 
