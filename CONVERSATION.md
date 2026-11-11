@@ -33,3 +33,9 @@ That session could push only to repos that already existed, so it asked for an e
 - **Request:** rewrite the rules for maximum profitability, keep security, then find data buyers.
 - **Done:** sections 8–10 of `BUILD_RULES.md`. The numbered style, repo, and stack rules are unchanged so "rule 5" still means one repo per build. The contributor share stays 85%. Premise, Field Agent, and Roamler are listed as prospective buyers for retail and public-place observations. A restricted place can be licensed only when the owner opts in. No contract was created.
 
+## 5. Web traffic buyers (2026-11-11)
+
+- **Request:** find buyers for web traffic data.
+- **Done:** Similarweb, Comscore, and Nielsen are prospective buyers in section 9 and in `TRAFFIC_BUYERS`. A packet exists only after opt-in, and it carries the site host and referral with the query string removed. `VEIL</>` VPN is not a source. No contract was created.
+
+
