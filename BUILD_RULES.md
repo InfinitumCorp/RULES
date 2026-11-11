@@ -141,10 +141,18 @@ These companies already pay for the same kind of consented observation `[HRVST]`
 
 Missions from these buyers may ask only for `retail`, `street`, `public_building`, or `field`.
 
+These companies already license opted-in web traffic for audience and site measurement. Approach them in this order. None of them is a customer yet. The source is an opted-in, aggregated packet (site host and referral, no query string) on `Cumulus://Cloud`. `VEIL</>` VPN is not a source.
+
+| Buyer | Site | What they pay for |
+|---|---|---|
+| Similarweb | [similarweb.com](https://www.similarweb.com) | Website traffic from a contributory network and data partnerships |
+| Comscore | [comscore.com](https://www.comscore.com) | Opted-in device and browsing use for audience measurement |
+| Nielsen | [nielsen.com](https://www.nielsen.com) | Digital audience measurement |
+
 ## 10. Security that profit cannot override
 
 - **Sign-in is `Cumulus://ID`.** Not a passcode, and not a separate password per app. A person without an account creates one at the ID host as part of the same sign-in.
-- A data licence needs an active, purpose-specific consent. Withdrawing consent delists the packet immediately. A restricted place (`private_residence`, `school`, `hospital`, `military`, `home_interior`) can be licensed only when the owner opts in for that place and that purpose. Without the opt-in it stays on the device. Never sell raw media, credentials, mailbox contents, or browsing history. ODIN° and `MIL` product data still stays out of the public marketplace unless a person approves that product.
+- A data licence needs an active, purpose-specific consent. Withdrawing consent delists the packet immediately. A restricted place (`private_residence`, `school`, `hospital`, `military`, `home_interior`) can be licensed only when the owner opts in for that place and that purpose. Without the opt-in it stays on the device. Web traffic can be licensed only when the owner opts in, and only as an aggregate: site host and referral, no query string. `VEIL</>` VPN does not sell browsing history. Never sell raw media, credentials, or mailbox contents. ODIN° and `MIL` product data still stays out of the public marketplace unless a person approves that product.
 - Row-level security stays on every table. The browser never receives the service-role key. Secrets stay in Cloudflare, Supabase, or GitHub secrets, never in a repo and never in chat.
 - Agents still ask before a production deploy, a DNS change, or anything that publishes or sends on the company's behalf. Agents never handle passwords, API keys, or payment details.
 
