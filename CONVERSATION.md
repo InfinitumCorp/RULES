@@ -27,3 +27,9 @@ That session could push only to repos that already existed, so it asked for an e
 2. **One repo per build.** The site and the product builds don't have their own InfinitumCorp repos yet. Create them and push each build.
 3. **Rollout.** Work through [`reports/brand-rollout.xlsx`](reports/brand-rollout.xlsx) and confirm every product page uses the wordmark, ™ markup and shared stylesheet.
 4. **Original commit.** If the session that made `fc39b33` is found, compare its files with these and merge anything that's missing.
+
+## 4. Profit and data buyers (2026-11-11)
+
+- **Request:** rewrite the rules for maximum profitability, keep security, then find data buyers.
+- **Done:** sections 8–10 of `BUILD_RULES.md`. The numbered style, repo, and stack rules are unchanged so "rule 5" still means one repo per build. The contributor share stays 85%. Premise, Field Agent, and Roamler are listed as prospective buyers for retail and public-place observations. A restricted place can be licensed only when the owner opts in. No contract was created.
+

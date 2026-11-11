@@ -11,6 +11,9 @@ The build rules for every Infinitum Corporation project.
 5. **One repo per build:** each build gets its own private repo under `InfinitumCorp`.
 6. **GitHub + Cloudflare + Supabase:** GitHub holds the code, Cloudflare holds every product domain and hosts the products, and Supabase is the backend.
 7. **Permissions:** agents build, commit and push. People approve repo creation, production deploys, DNS and anything that publishes or uses credentials.
+8. **Profit:** every civil product has a price, or is a free funnel into one. The published data split stays 85% to the contributor. Stripe takes the card. No invented contracts.
+9. **Data buyers:** Premise, Field Agent, then Roamler. Prospective only, and only for retail and public-place observations.
+10. **Security holds:** sign in with `Cumulus://ID` (create one if you don't have one). Consent before any sale. Restricted places leave the device only if the owner opts in. No raw media, credentials, mail, or browsing history. Secrets stay out of repos and chat.
 
 The full rules are in [`BUILD_RULES.md`](BUILD_RULES.md).
 
@@ -18,7 +21,7 @@ The full rules are in [`BUILD_RULES.md`](BUILD_RULES.md).
 
 | Path | What it is |
 |---|---|
-| [`BUILD_RULES.md`](BUILD_RULES.md) | The full rules: style, fonts, colors, wordmarks and ™, repos, GitHub + Cloudflare + Supabase and product domains, permissions |
+| [`BUILD_RULES.md`](BUILD_RULES.md) | The full rules: style, fonts, colors, wordmarks and ™, repos, GitHub + Cloudflare + Supabase, permissions, profit, data buyers, and the security those cannot override |
 | [`CONVERSATION.md`](CONVERSATION.md) | How this repo came about, request by request, plus the open items |
 | [`brand/infinitum.css`](brand/infinitum.css) | Shared stylesheet: tokens, type, ™, focus and motion rules |
 | [`brand/wordmarks.md`](brand/wordmarks.md) | Every product wordmark, its category and its page |

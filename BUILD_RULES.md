@@ -118,3 +118,33 @@ These repos still have a `vercel.json` and need to move to Cloudflare Workers: `
 - Agents **must ask first** before: creating or deleting repos, changing repo visibility, deploying to production domains, changing DNS, or anything that publishes or sends on the company's behalf.
 - Agents **never** handle passwords, API keys or payment details in chat. Sign-ins are done by a person.
 - Military-only products (ODIN° and all `MIL` editions) stay out of public token, data-sale and marketing material unless a person approves it.
+
+## 8. Profit
+
+Make money on every civil product. Do not invent a contract, a balance, or a licence to look further along than you are.
+
+- A civil product is not done until it has a price in the revenue catalog, or it is an explicit free funnel that names the paid product it feeds. `VEIL</>` stays free and earns by referral. Do not bolt a checkout onto a product that promised to be free.
+- Charge what is already live before building a new unpaid surface. Checkout goes through the revenue API and Stripe. Card numbers never touch an Infinitum server.
+- The published split stays: **85% of net data-licence revenue to the contributor, 15% to the platform.** `[HRVST]` missions keep the 20% fee. `Cumulus://Cloud` missions keep the 15% fee. Profit on data comes from more paid missions and licences, not from cutting the contributor's share.
+- Marketing sites that did not promise to be ad-free may run AdSense for publisher `ca-pub-7308175971826620`. Consumer apps may run AdMob. `VEIL</>` VPN does not inject ads or sell browsing history. ODIN° and every `MIL` edition do not carry ads or public data sales.
+- A data licence or mission exists only after a person signs it. Until then a buyer in the list below is prospective.
+
+## 9. Data buyers
+
+These companies already pay for the same kind of consented observation `[HRVST]` lists: retail shelves and public places. Approach them in this order. None of them is a customer yet.
+
+| Buyer | Site | What they pay for |
+|---|---|---|
+| Premise | [premise.com](https://premise.com) | Retail-shelf audits and public-place inspections, worldwide |
+| Field Agent | [fieldagent.net](https://www.fieldagent.net) | In-store price, display and availability checks |
+| Roamler | [roamler.com](https://www.roamler.com) | FMCG shelf execution for brands and retailers |
+
+Missions from these buyers may ask only for `retail`, `street`, `public_building`, or `field`.
+
+## 10. Security that profit cannot override
+
+- **Sign-in is `Cumulus://ID`.** Not a passcode, and not a separate password per app. A person without an account creates one at the ID host as part of the same sign-in.
+- A data licence needs an active, purpose-specific consent. Withdrawing consent delists the packet immediately. A restricted place (`private_residence`, `school`, `hospital`, `military`, `home_interior`) can be licensed only when the owner opts in for that place and that purpose. Without the opt-in it stays on the device. Never sell raw media, credentials, mailbox contents, or browsing history. ODIN° and `MIL` product data still stays out of the public marketplace unless a person approves that product.
+- Row-level security stays on every table. The browser never receives the service-role key. Secrets stay in Cloudflare, Supabase, or GitHub secrets, never in a repo and never in chat.
+- Agents still ask before a production deploy, a DNS change, or anything that publishes or sends on the company's behalf. Agents never handle passwords, API keys, or payment details.
+
