@@ -12,7 +12,7 @@ The build rules for every Infinitum Corporation project.
 6. **GitHub + Cloudflare + Supabase:** GitHub holds the code, Cloudflare holds every product domain and hosts the products, and Supabase is the backend.
 7. **Permissions:** agents build, commit and push. People approve repo creation, production deploys, DNS and anything that publishes or uses credentials.
 8. **Profit:** every civil product has a price, or is a free funnel into one. The published data split stays 85% to the contributor. Stripe takes the card. No invented contracts.
-9. **Data buyers:** Premise, Field Agent, then Roamler for places. Similarweb, Comscore, then Nielsen for opted-in web traffic. Prospective only. `VEIL</>` VPN is not a traffic source.
+9. **Data buyers:** Premise, StoreSight (Field Agent), Roamler, BeMyEye, then NielsenIQ for places. Similarweb, Comscore, Nielsen, then Ipsos for opted-in web traffic. The contact list is `infinitum-revenue/docs/buyer-contacts.md`. Prospective only. `VEIL</>` VPN is not a traffic source.
 10. **Security holds:** sign in with `Cumulus://ID` (create one if you don't have one). Consent before any sale. Restricted places and web traffic leave the device only if the owner opts in. No raw media, credentials, mail, or query strings. Secrets stay out of repos and chat.
 
 The full rules are in [`BUILD_RULES.md`](BUILD_RULES.md).

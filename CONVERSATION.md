@@ -38,4 +38,10 @@ That session could push only to repos that already existed, so it asked for an e
 - **Request:** find buyers for web traffic data.
 - **Done:** Similarweb, Comscore, and Nielsen are prospective buyers in section 9 and in `TRAFFIC_BUYERS`. A packet exists only after opt-in, and it carries the site host and referral with the query string removed. `VEIL</>` VPN is not a source. No contract was created.
 
+## 6. More buyers and a contact list (2026-11-11)
+
+- **Request:** find more buyers and set up a contact list.
+- **Done:** BeMyEye and NielsenIQ for places, Ipsos for web traffic. Field Agent is listed under its current name, StoreSight. Every row has the public contact page or inbox the company publishes. The working list is `infinitum-revenue/docs/buyer-contacts.md`. No contract was created.
+
+
 

@@ -133,21 +133,26 @@ Make money on every civil product. Do not invent a contract, a balance, or a lic
 
 These companies already pay for the same kind of consented observation `[HRVST]` lists: retail shelves and public places. Approach them in this order. None of them is a customer yet.
 
-| Buyer | Site | What they pay for |
-|---|---|---|
-| Premise | [premise.com](https://premise.com) | Retail-shelf audits and public-place inspections, worldwide |
-| Field Agent | [fieldagent.net](https://www.fieldagent.net) | In-store price, display and availability checks |
-| Roamler | [roamler.com](https://www.roamler.com) | FMCG shelf execution for brands and retailers |
+| Buyer | Site | What they pay for | Contact |
+|---|---|---|---|
+| Premise | [premise.com](https://premise.com) | Retail-shelf audits and public-place inspections, worldwide | [Get in touch](https://premise.com/get-in-touch/) |
+| StoreSight (Field Agent) | [storesight.com](https://storesight.com) | In-store price, display and availability checks | [Contact](https://storesight.com/contact) |
+| Roamler | [roamler.com](https://www.roamler.com) | FMCG shelf execution for brands and retailers | [Client form](https://www.roamler.com/clients/company/contact/) |
+| BeMyEye | [bemyeye.com](https://www.bemyeye.com) | Retail audits and street observations | [sales@bemyeye.com](mailto:sales@bemyeye.com) |
+| NielsenIQ | [nielseniq.com](https://nielseniq.com) | Retail measurement | [Contact](https://nielseniq.com/global/en/about-us/contact-us/) |
 
 Missions from these buyers may ask only for `retail`, `street`, `public_building`, or `field`.
 
 These companies already license opted-in web traffic for audience and site measurement. Approach them in this order. None of them is a customer yet. The source is an opted-in, aggregated packet (site host and referral, no query string) on `Cumulus://Cloud`. `VEIL</>` VPN is not a source.
 
-| Buyer | Site | What they pay for |
-|---|---|---|
-| Similarweb | [similarweb.com](https://www.similarweb.com) | Website traffic from a contributory network and data partnerships |
-| Comscore | [comscore.com](https://www.comscore.com) | Opted-in device and browsing use for audience measurement |
-| Nielsen | [nielsen.com](https://www.nielsen.com) | Digital audience measurement |
+| Buyer | Site | What they pay for | Contact |
+|---|---|---|---|
+| Similarweb | [similarweb.com](https://www.similarweb.com) | Website traffic from a contributory network and data partnerships | [Contact](https://www.similarweb.com/corp/contact-us/) |
+| Comscore | [comscore.com](https://www.comscore.com) | Opted-in device and browsing use for audience measurement | [Data partners](https://www.comscore.com/About/Privacy/Partners) |
+| Nielsen | [nielsen.com](https://www.nielsen.com) | Digital audience measurement | [Contact](https://www.nielsen.com/contact-us/) |
+| Ipsos | [ipsos.com](https://www.ipsos.com) | Audience measurement. Ipsos iris licenses clickstream. | [Ipsos iris contact](https://iris.ipsos.com/contact/) |
+
+The same list, with the order to approach them, is `docs/buyer-contacts.md` in `infinitum-revenue`.
 
 ## 10. Security that profit cannot override
 
