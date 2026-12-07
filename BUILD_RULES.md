@@ -171,5 +171,6 @@ Labyrinth `*LBRNTH` (`lbrnth.app`) is Infinitum's own code host. GitHub stays th
 - The workflow reads the secret `LBRNTH_MIRROR_TOKEN` and the variable `LBRNTH_PRODUCT` (the Labyrinth product namespace for that repo). Set them at the organization level once; a repo without them logs "not configured" and mirrors nothing instead of failing.
 - Agents that push or merge check the mirror run. If it failed or is not configured, they say so in their reply; they never paste a Labyrinth credential into chat or a repo.
 - ODIN° and `MIL` repos mirror only to a Labyrinth organization restricted to the people cleared for them.
-- **Open item (2026-12-07):** Labyrinth's API accepts only a live `Cumulus://ID` session or a 15-minute token tied to one, so it cannot issue `LBRNTH_MIRROR_TOKEN` yet. Until `packages/lbrnth` in `infinitum-nexus` gains an org-scoped, write-only, revocable mirror credential, the workflows stay dormant.
+- `LBRNTH_MIRROR_TOKEN` is a Labyrinth **mirror credential**: an org admin issues it on lbrnth.app (Agents › GitHub mirror). It can only list, create, branch, read history and commit; it lasts 90 days and ends when revoked or when its issuer leaves the organization. Store it only as a GitHub organization secret.
+- **Open item (2026-12-07):** mirror credentials arrive with infinitum-nexus PR #380; the workflows stay dormant until it is merged and deployed and the secret is set.
 
