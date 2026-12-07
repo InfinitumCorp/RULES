@@ -94,6 +94,7 @@ The stack for every product:
 | `infinitumfabric.app` | `FABRIC` |
 | `infinitumveil.app` | `VEIL</>` browser |
 | `infinitumveilvpn.app` | `VEIL</>` VPN |
+| `lbrnth.app` | Labyrinth `*LBRNTH` (code host) |
 
 `METATRON¹⁰⁰`'s canonical domain is `mttrn.app`. It is registered, but it is not on Cloudflare yet, so add it to the table once its zone is active. The code already uses it.
 
@@ -160,4 +161,15 @@ The same list, with the order to approach them, is `docs/buyer-contacts.md` in `
 - A data licence needs an active, purpose-specific consent. Withdrawing consent delists the packet immediately. A restricted place (`private_residence`, `school`, `hospital`, `military`, `home_interior`) can be licensed only when the owner opts in for that place and that purpose. Without the opt-in it stays on the device. Web traffic can be licensed only when the owner opts in, and only as an aggregate: site host and referral, no query string. `VEIL</>` VPN does not sell browsing history. Never sell raw media, credentials, or mailbox contents. ODIN° and `MIL` product data still stays out of the public marketplace unless a person approves that product.
 - Row-level security stays on every table. The browser never receives the service-role key. Secrets stay in Cloudflare, Supabase, or GitHub secrets, never in a repo and never in chat.
 - Agents still ask before a production deploy, a DNS change, or anything that publishes or sends on the company's behalf. Agents never handle passwords, API keys, or payment details.
+
+## 11. Mirror to Labyrinth
+
+Labyrinth `*LBRNTH` (`lbrnth.app`) is Infinitum's own code host. GitHub stays the place builds are pushed; Labyrinth keeps a private copy of everything.
+
+- **Every push and merge to an InfinitumCorp GitHub repo is also sent to Labyrinth**: same repository name, same branch, one Labyrinth commit per GitHub push. This applies to people and to agents.
+- Each repo does this with `.github/workflows/mirror-to-labyrinth.yml` and `scripts/mirror-to-labyrinth.mjs`, copied from [`lbrnth-app`](https://github.com/InfinitumCorp/lbrnth-app). Add both files when a repo is created or next touched.
+- The workflow reads the secret `LBRNTH_MIRROR_TOKEN` and the variable `LBRNTH_PRODUCT` (the Labyrinth product namespace for that repo). Set them at the organization level once; a repo without them logs "not configured" and mirrors nothing instead of failing.
+- Agents that push or merge check the mirror run. If it failed or is not configured, they say so in their reply; they never paste a Labyrinth credential into chat or a repo.
+- ODIN° and `MIL` repos mirror only to a Labyrinth organization restricted to the people cleared for them.
+- **Open item (2026-12-07):** Labyrinth's API accepts only a live `Cumulus://ID` session or a 15-minute token tied to one, so it cannot issue `LBRNTH_MIRROR_TOKEN` yet. Until `packages/lbrnth` in `infinitum-nexus` gains an org-scoped, write-only, revocable mirror credential, the workflows stay dormant.
 

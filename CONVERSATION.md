@@ -43,5 +43,8 @@ That session could push only to repos that already existed, so it asked for an e
 - **Request:** find more buyers and set up a contact list.
 - **Done:** BeMyEye and NielsenIQ for places, Ipsos for web traffic. Field Agent is listed under its current name, StoreSight. Every row has the public contact page or inbox the company publishes. The working list is `infinitum-revenue/docs/buyer-contacts.md`. No contract was created.
 
+## 7. Labyrinth live and mirrored (2026-12-07)
 
+- **Request:** take the Labyrinth site (lbrnth.app) live, and from now on, when we push or merge to GitHub, send it to Labyrinth too.
+- **Done:** rule 11 and the `lbrnth.app` row in section 6. The site goes in its own repo, `lbrnth-app`, on Cloudflare Workers. The mirror workflow lives there for every repo to copy. It stays dormant until Labyrinth can issue a mirror credential.
 
