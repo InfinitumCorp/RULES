@@ -4,7 +4,7 @@
 
 Surveyed 2026-11-06. Licenses were checked from each clone's actual `LICENSE` / `NOTICE` files (`license-scan.json`), not just GitHub's label. Metadata for every public repo is in `INVENTORY.md` / `inventory-all-repos.json`. Clones live in `oss-intel/<org>/<repo>`; they are shallow (`--depth 1`), were cloned with hooks disabled and LFS smudge off, and **nothing in them has been installed, built or run**.
 
-Products follow `brand/wordmarks.md` in InfinitumCorp/RULES. `:\ARCHITECT\` is the new name for the former `/CNDCTR/`.
+Products follow `brand/wordmarks.md` in InfinitumCorp/RULES. `/CNDCTR/` is the product name (it was briefly called `:\ARCHITECT\` from Nov 22 2026 until Jan 1 2027).
 
 ## Ground rules (apply to every row)
 
@@ -29,19 +29,19 @@ github.com/machindustries is a verified org (domain machindustries.com) with **n
 
 | Repo | License (file) | What Infinitum can use | Product | Obligations / restrictions | Status |
 |---|---|---|---|---|---|
-| codex | Apache-2.0 + NOTICE + `third_party/` | Agent-harness patterns in `codex-rs/`: `linux-sandbox` (Landlock/seccomp), `windows-sandbox-rs`, `execpolicy` (command allow/deny rules), `apply-patch`, `rmcp-client` (MCP client), `network-proxy`, `secrets`, `process-hardening`, `exec-server` | :\ARCHITECT\, SCALVS.ai | Keep NOTICE; `third_party/` has its own licenses; don't use the "Codex" name | ✅ |
-| codex-security | Apache-2.0 | Vulnerability find → validate → fix loop, TS SDK | :\ARCHITECT\, VEIL</> | Keep license; no OpenAI branding | ✅ |
-| codex-plugin-cc | Apache-2.0 + NOTICE | Pattern for delegating review/rescue tasks between agents | :\ARCHITECT\ | Keep NOTICE | ✅ |
-| symphony | Apache-2.0 + NOTICE | Isolated autonomous implementation runs per task (Elixir) | :\ARCHITECT\, SCALVS.ai | Keep NOTICE | ✅ |
+| codex | Apache-2.0 + NOTICE + `third_party/` | Agent-harness patterns in `codex-rs/`: `linux-sandbox` (Landlock/seccomp), `windows-sandbox-rs`, `execpolicy` (command allow/deny rules), `apply-patch`, `rmcp-client` (MCP client), `network-proxy`, `secrets`, `process-hardening`, `exec-server` | /CNDCTR/, SCALVS.ai | Keep NOTICE; `third_party/` has its own licenses; don't use the "Codex" name | ✅ |
+| codex-security | Apache-2.0 | Vulnerability find → validate → fix loop, TS SDK | /CNDCTR/, VEIL</> | Keep license; no OpenAI branding | ✅ |
+| codex-plugin-cc | Apache-2.0 + NOTICE | Pattern for delegating review/rescue tasks between agents | /CNDCTR/ | Keep NOTICE | ✅ |
+| symphony | Apache-2.0 + NOTICE | Isolated autonomous implementation runs per task (Elixir) | /CNDCTR/, SCALVS.ai | Keep NOTICE | ✅ |
 | openai-agents-python | MIT | Multi-agent framework (handoffs, guardrails, tracing); `pip install openai-agents` | SCALVS.ai, +SPCTR | MIT notice | ✅ |
 | openai-agents-js | MIT | Same in TS, plus voice agents; npm `@openai/agents` | SCALVS.ai, METATRON¹⁰⁰ | MIT notice; `prepare` script, read before install from source | ✅ |
 | swarm | MIT | Minimal handoff/routine orchestration pattern (educational) | SCALVS.ai | MIT notice | ✅ |
-| openai-python / openai-node | Apache-2.0 | Official API clients (OpenAI-compatible endpoints) | :\ARCHITECT\, SCALVS.ai, Cumulus://Cloud | Dependency only | ✅ |
+| openai-python / openai-node | Apache-2.0 | Official API clients (OpenAI-compatible endpoints) | /CNDCTR/, SCALVS.ai, Cumulus://Cloud | Dependency only | ✅ |
 | openai-openapi | MIT | OpenAPI spec of the API: generate an OpenAI-compatible gateway on Cumulus | Cumulus://Cloud | MIT notice | ✅ |
 | gpt-oss | Apache-2.0 | Open-weight 20B/120B models plus reference inference: self-hosted LLM | Cumulus://Cloud, #THRONE, ODIN° (air-gapped) | Apache-2.0 weights; also follow the gpt-oss usage policy in the repo | ⚠️ |
 | harmony | Apache-2.0 | Response-format renderer that gpt-oss needs (Rust/Python) | Cumulus://Cloud, #THRONE | Keep license | ✅ |
 | whisper | MIT | Speech-to-text (code + weights MIT); `pip install openai-whisper` | E(O)N, [HRVST], METATRON¹⁰⁰, ODIN° | MIT notice; needs ffmpeg | ✅ |
-| tiktoken | MIT | Fast BPE token counting for context-window management | SCALVS.ai, :\ARCHITECT\, Cumulus://Cloud | MIT; `setup.py` builds Rust | ✅ |
+| tiktoken | MIT | Fast BPE token counting for context-window management | SCALVS.ai, /CNDCTR/, Cumulus://Cloud | MIT; `setup.py` builds Rust | ✅ |
 | CLIP | MIT | Image–text embeddings: zero-shot tagging and visual search | [HRVST], >_ARGUS, ei·det·ic | MIT; weights' model card warns against surveillance-style face ID, so don't use it for identity matching | ⚠️ |
 | privacy-filter | Apache-2.0 | On-device PII detection and masking model plus `opf` CLI (1.5B / 50M active) | ei·det·ic, FABRIC, VEIL</>, [HRVST], +SPCTR | Keep license; check checkpoint terms | ✅ |
 | openai-realtime-embedded | MIT | Realtime voice on microcontrollers (ESP32) | E(O)N | MIT notice | ✅ |
@@ -49,8 +49,8 @@ github.com/machindustries is a verified org (domain machindustries.com) with **n
 | openai-realtime-agents | MIT | Agent handoff patterns over the Realtime API | METATRON¹⁰⁰, +SPCTR | MIT | ✅ |
 | openai-voice-agent-sdk-sample | MIT | Voice layer for the Agents SDK | E(O)N, METATRON¹⁰⁰ | MIT | ✅ |
 | openai-live-console | MIT + THIRD_PARTY_NOTICES | Local voice console with read-only tools and backend delegation | E(O)N, ODIN° | Keep both notice files | ✅ |
-| openai-cua-sample-app | MIT | Computer-use agent harness (browser/VM) | SCALVS.ai, :\ARCHITECT\ | MIT | ✅ |
-| mcp-extensions | Apache-2.0 | Build MCP plugins that act like native app features | METATRON¹⁰⁰, :\ARCHITECT\ | Keep license | ✅ |
+| openai-cua-sample-app | MIT | Computer-use agent harness (browser/VM) | SCALVS.ai, /CNDCTR/ | MIT | ✅ |
+| mcp-extensions | Apache-2.0 | Build MCP plugins that act like native app features | METATRON¹⁰⁰, /CNDCTR/ | Keep license | ✅ |
 | apps-sdk-ui | MIT | UI kit for apps inside chat clients | METATRON¹⁰⁰ | MIT; don't copy OpenAI visual identity | ✅ |
 | chatkit-js | Apache-2.0 + NOTICE | Embeddable chat UI | +SPCTR, METATRON¹⁰⁰, site | Keep NOTICE | ✅ |
 | tunnel-client | Apache-2.0 + NOTICE | Customer-run outbound tunnel so private/localhost MCP servers reach a cloud agent | FABRIC, Cumulus://Cloud, ÆTHER | Keep NOTICE | ✅ |
@@ -58,8 +58,8 @@ github.com/machindustries is a verified org (domain machindustries.com) with **n
 | openai-knowledge-retrieval | MIT | RAG starter (ingest → index → cite) | SCALVS.ai, +SPCTR | MIT | ✅ |
 | openai-cs-agents-demo | MIT | Customer-service multi-agent demo with guardrails | +SPCTR | MIT | ✅ |
 | openai-security-bots | MIT | Slack-based security triage bots | VEIL</>, ODIN° SOC | MIT | ✅ |
-| evals | MIT (code); per-dataset licenses | Eval harness and registry | :\ARCHITECT\, SCALVS.ai QA | **Datasets under `evals/registry/data` differ**: some CC-BY-SA/GFDL (copyleft), so don't ship those | ⚠️ |
-| simple-evals / human-eval | MIT | Lightweight benchmark runners (code generation: HumanEval) | :\ARCHITECT\ | MIT; human-eval runs model-written code, so sandbox it | ✅ |
+| evals | MIT (code); per-dataset licenses | Eval harness and registry | /CNDCTR/, SCALVS.ai QA | **Datasets under `evals/registry/data` differ**: some CC-BY-SA/GFDL (copyleft), so don't ship those | ⚠️ |
+| simple-evals / human-eval | MIT | Lightweight benchmark runners (code generation: HumanEval) | /CNDCTR/ | MIT; human-eval runs model-written code, so sandbox it | ✅ |
 | model_spec | CC0-1.0 | Public-domain behaviour spec: a starting point for Infinitum's AI conduct policy | SCALVS.ai, all AI products | None (CC0); still don't present it as OpenAI's | ✅ |
 | skills, plugins, role-specific-plugins, codex-universal, openai-mcpkit | **No license** | Read for ideas | — | All rights reserved | 🚫 |
 | tart, orchard, openai-responses-starter-app, openai-testing-agent-demo, mle-bench, openai-chatkit-advanced-samples | NOASSERTION (custom/unclear) | Not cloned; tart uses Fair Source (not open source) | — | Read the license before any use | 🚫 |
@@ -72,10 +72,10 @@ Not cloned but permissive and possibly worth a look later: `openai-cookbook` (MI
 |---|---|---|---|---|---|
 | grok-1 | Apache-2.0 (code + weights) | 314B MoE open weights plus JAX inference: research or on-prem LLM | Cumulus://Cloud, #THRONE | Keep license; weights are huge (download separately via torrent/HF); "Grok" name not usable | ✅ |
 | x-algorithm | Apache-2.0 | Large-scale recommendation stack: `candidate-pipeline`, `home-mixer`, `simclusters`, `visibility-filtering`, `user-cred-v2`, `abuse-*`, `safety-label-*` | FABRIC (data-economy feed/ranking), [HRVST], +SPCTR, ei·det·ic (trust scoring) | Keep license; much of it is Twitter-derived (Scala); review per-file headers | ✅ |
-| xai-sdk-python / xai-sdk-ts | Apache-2.0 (+ NOTICE for TS) | gRPC SDKs, so Infinitum products can add Grok as a model provider | :\ARCHITECT\, SCALVS.ai | Keep NOTICE; TS has a `prepare` script | ✅ |
+| xai-sdk-python / xai-sdk-ts | Apache-2.0 (+ NOTICE for TS) | gRPC SDKs, so Infinitum products can add Grok as a model provider | /CNDCTR/, SCALVS.ai | Keep NOTICE; TS has a `prepare` script | ✅ |
 | xai-proto | Apache-2.0 | Protobuf API definitions: a template for Infinitum's own gRPC model API | Cumulus://Cloud | Keep license | ✅ |
-| grok-build-plugin-cc | Apache-2.0 + NOTICE | Cross-agent delegation plugin pattern | :\ARCHITECT\ | Keep NOTICE | ✅ |
-| grok-build | Apache-2.0 + THIRD-PARTY-NOTICES (verified) | Coding-agent harness and full-screen TUI (Rust) | :\ARCHITECT\ | Keep LICENSE and THIRD-PARTY-NOTICES; no Grok/xAI branding | ✅ |
+| grok-build-plugin-cc | Apache-2.0 + NOTICE | Cross-agent delegation plugin pattern | /CNDCTR/ | Keep NOTICE | ✅ |
+| grok-build | Apache-2.0 + THIRD-PARTY-NOTICES (verified) | Coding-agent harness and full-screen TUI (Rust) | /CNDCTR/ | Keep LICENSE and THIRD-PARTY-NOTICES; no Grok/xAI branding | ✅ |
 | community-writer | Apache-2.0 | AI drafting of Community-Notes-style context notes | FABRIC (trust layer), Firmament Network | Keep license | ✅ |
 | xai-cookbook | MIT (root LICENSE) | API usage examples | SCALVS.ai | MIT; GitHub labels it NOASSERTION, so check individual notebooks for other notices | ✅ |
 | grok-prompts | **AGPL-3.0** | System-prompt design as reference only | — | Copyleft: don't copy | 🚫 |
@@ -96,8 +96,8 @@ Not cloned but permissive and possibly worth a look later: `openai-cookbook` (MI
 | witchcraft-rust-server | Apache-2.0 | Opinionated Rust service server (health, metrics, config) | Cumulus://Cloud, ÆTHER backend | Keep license | ✅ |
 | windows-event-forwarding / osquery-configuration / alerting-detection-strategy-framework / exploitguard | MIT | Endpoint detection configs, osquery packs, alerting-strategy template, Windows Exploit Guard hardening | ODIN° SOC, #THRONE fleet hardening, VEIL</> | MIT notices | ✅ |
 | phishcatch | Apache-2.0 | Browser extension that detects corporate-password reuse on outside sites | VEIL</> Browser | Keep license | ✅ |
-| log4j-sniffer | Apache-2.0 | Archive scanner for vulnerable dependencies | :\ARCHITECT\ (supply-chain checks) | Keep license | ✅ |
-| policy-bot / go-githubapp / bulldozer | Apache-2.0 | PR approval-policy GitHub App, app framework, auto-merge bot | Internal (InfinitumCorp GitHub), :\ARCHITECT\ | Keep license; bulldozer clone still retrying | ✅ |
+| log4j-sniffer | Apache-2.0 | Archive scanner for vulnerable dependencies | /CNDCTR/ (supply-chain checks) | Keep license | ✅ |
+| policy-bot / go-githubapp / bulldozer | Apache-2.0 | PR approval-policy GitHub App, app framework, auto-merge bot | Internal (InfinitumCorp GitHub), /CNDCTR/ | Keep license; bulldozer clone still retrying | ✅ |
 | foundry-platform-python / gotham-platform-python | Apache-2.0 | Official Foundry/Gotham API clients, for interop when a customer runs Palantir | ODIN°, >_ARGUS | Code is Apache, but using the APIs needs a Palantir account and its terms | ⚠️ |
 | defense-sdk-examples | Apache-2.0 (root) | Ontology-explorer and Gotham API explorer examples | ODIN°, >_ARGUS | Needs Palantir's Defense SDK, which is under separate terms; export review | ⚠️ |
 | palantir-mcp | MIT | MCP server that bridges agents to a data platform | SCALVS.ai, ODIN° | MIT notice; `prepare` script | ✅ |
@@ -143,7 +143,7 @@ The official `spacex` account holds only old kernel trees and forks of third-par
 
 | Product | Best reuse (permissive) |
 |---|---|
-| :\ARCHITECT\ | codex `codex-rs` sandbox, execpolicy and apply-patch crates (Apache); symphony; grok-build (once verified); evals/human-eval; log4j-sniffer; policy-bot |
+| /CNDCTR/ | codex `codex-rs` sandbox, execpolicy and apply-patch crates (Apache); symphony; grok-build (once verified); evals/human-eval; log4j-sniffer; policy-bot |
 | SCALVS.ai | openai-agents-python / -js (MIT); tiktoken; openai-knowledge-retrieval; palantir-mcp; model_spec (CC0) as a policy base |
 | METATRON¹⁰⁰ | blueprint (Apache); realtime-voice-component; mcp-extensions; apps-sdk-ui; chatkit-js |
 | ODIN° | blueprint UI; fleet-telemetry ingestion; vehicle-command signing; gpt-oss + whisper air-gapped; Palantir SOC configs; Lattice/Gotham interop via official SDKs only |
@@ -169,7 +169,7 @@ Stack rule for anything built from this list: every product domain is hosted on 
 |---|---|---|---|---|---|
 | google/langextract | Apache-2.0 | LLM-driven structured extraction from unstructured text, with source grounding | >_ARGUS, +SPCTR, ei·det·ic | Keep license | ✅ |
 | google/magika | Apache-2.0 | AI file-type detection (Python/JS/Rust), to scan uploads before they're stored | Cumulus://Cloud, FABRIC, VEIL</> | Keep license | ✅ |
-| google/osv-scanner | Apache-2.0 | Dependency vulnerability scanning in CI | :\ARCHITECT\, all repos | Keep license | ✅ |
+| google/osv-scanner | Apache-2.0 | Dependency vulnerability scanning in CI | /CNDCTR/, all repos | Keep license | ✅ |
 | google/tsunami-security-scanner | Apache-2.0 | Plugin-based network vulnerability scanner | ODIN° SOC, Cumulus://Cloud | Keep license | ✅ |
 | google/differential-privacy | Apache-2.0 (+ `third_party/`) | DP aggregation libraries (C++/Go/Java) | [HRVST], FABRIC data exchange, ei·det·ic | Keep license and third_party notices | ✅ |
 | google/s2geometry | Apache-2.0 + NOTICE | Spherical geometry and cell indexing | >_ARGUS, ODIN°, DAEMON geofencing | Keep NOTICE | ✅ |
@@ -186,8 +186,8 @@ Stack rule for anything built from this list: every product domain is hosted on 
 | microsoft/presidio | MIT | PII detection and anonymization (analyzer + anonymizer) | ei·det·ic, FABRIC, +SPCTR, [HRVST] | MIT notice | ✅ |
 | microsoft/BitNet | MIT | 1-bit LLM inference (bitnet.cpp) for CPU/edge | E(O)N, POLLEN, Flower, #THRONE | MIT | ✅ |
 | microsoft/graphrag | MIT | Graph-based RAG over document corpora | >_ARGUS, +SPCTR, SCALVS.ai | MIT | ✅ |
-| microsoft/markitdown | MIT | Convert Office/PDF/etc. to Markdown for LLM ingestion | SCALVS.ai, :\ARCHITECT\ | MIT | ✅ |
-| microsoft/playwright-mcp | Apache-2.0 | Browser-automation MCP server | :\ARCHITECT\, SCALVS.ai | Keep license | ✅ |
+| microsoft/markitdown | MIT | Convert Office/PDF/etc. to Markdown for LLM ingestion | SCALVS.ai, /CNDCTR/ | MIT | ✅ |
+| microsoft/playwright-mcp | Apache-2.0 | Browser-automation MCP server | /CNDCTR/, SCALVS.ai | Keep license | ✅ |
 | microsoft/TypeChat | MIT | Schema-typed natural-language → JSON | METATRON¹⁰⁰ | MIT | ✅ |
 | microsoft/VibeVoice | MIT (code) | Long-form and realtime TTS | E(O)N, METATRON¹⁰⁰ | Microsoft pulled parts of it over deepfake misuse and the README calls it a research framework; voice cloning is off-limits; disclose synthetic speech | ⚠️ |
 | microsoft/autogen, OmniParser | **CC-BY-4.0** (docs-style license on code) | — | — | Attribution license, not a software license; reference only | 🚫 |
@@ -199,15 +199,15 @@ Stack rule for anything built from this list: every product domain is hosted on 
 | apple/pfl-research | Apache-2.0 | Private federated-learning simulation | [HRVST], E(O)N on-device learning | Keep license | ✅ |
 | aws/s2n-quic | Apache-2.0 + NOTICE | Rust QUIC implementation | ÆTHER, VEIL VPN | Keep NOTICE | ✅ |
 | awslabs/git-secrets | Apache-2.0 + NOTICE | Pre-commit secret scanning | All repos | Keep NOTICE | ✅ |
-| awslabs/cli-agent-orchestrator | Apache-2.0 + NOTICE | Orchestrating several coding-agent CLIs | :\ARCHITECT\ | Keep NOTICE | ✅ |
-| NVIDIA/garak | Apache-2.0 | LLM vulnerability scanner (prompt injection, jailbreaks) | SCALVS.ai, :\ARCHITECT\, ODIN° | Keep license | ✅ |
-| NVIDIA/OpenShell | Apache-2.0 + THIRD-PARTY-NOTICES | Safe private runtime for autonomous agents | :\ARCHITECT\, SCALVS.ai | Keep notices | ✅ |
-| NVIDIA/SkillSpector | Apache-2.0 + THIRD_PARTY_NOTICES | Security scanner for agent skills | :\ARCHITECT\ | Keep notices | ✅ |
+| awslabs/cli-agent-orchestrator | Apache-2.0 + NOTICE | Orchestrating several coding-agent CLIs | /CNDCTR/ | Keep NOTICE | ✅ |
+| NVIDIA/garak | Apache-2.0 | LLM vulnerability scanner (prompt injection, jailbreaks) | SCALVS.ai, /CNDCTR/, ODIN° | Keep license | ✅ |
+| NVIDIA/OpenShell | Apache-2.0 + THIRD-PARTY-NOTICES | Safe private runtime for autonomous agents | /CNDCTR/, SCALVS.ai | Keep notices | ✅ |
+| NVIDIA/SkillSpector | Apache-2.0 + THIRD_PARTY_NOTICES | Security scanner for agent skills | /CNDCTR/ | Keep notices | ✅ |
 | NVIDIA/TensorRT-LLM, Megatron-LM, cosmos, cutlass | NOASSERTION | — | — | Read the license before any use | 🚫 |
 | Netflix/bless | Apache-2.0 + NOTICE | Short-lived SSH certificate authority | #THRONE fleet, Cumulus://Cloud ops | Keep NOTICE; AWS Lambda-specific, so port it to a Cloudflare Worker | ✅ |
 | Netflix/msl | Apache-2.0 | Message Security Layer: entity auth, key exchange, encrypted and integrity-protected messages | ÆTHER, FABRIC, E(O)N | Keep license | ✅ |
 | uber/h3, h3-js | Apache-2.0 + NOTICE | Hexagonal hierarchical geospatial index | >_ARGUS, ODIN°, POLLEN swarm sectoring, DAEMON | Keep NOTICE | ✅ |
-| uber/ADR | Apache-2.0 + NOTICE | AI-agent observability and security benchmarks | SCALVS.ai, :\ARCHITECT\ | Keep NOTICE | ✅ |
+| uber/ADR | Apache-2.0 + NOTICE | AI-agent observability and security benchmarks | SCALVS.ai, /CNDCTR/ | Keep NOTICE | ✅ |
 | cloudflare/boringtun | BSD-3-Clause | Userspace WireGuard in Rust | VEIL VPN, ÆTHER | BSD-3 notice; no Cloudflare endorsement; "WireGuard" is a registered trademark, so don't brand the product with it | ✅ |
 | cloudflare/quiche | BSD-2-Clause | QUIC + HTTP/3 | ÆTHER, VEIL</> | BSD-2 notice | ✅ |
 | cloudflare/pingora | Apache-2.0 | Rust framework for fast programmable proxies | Cumulus://Cloud gateway, VEIL VPN | Keep license | ✅ |
@@ -215,9 +215,9 @@ Stack rule for anything built from this list: every product domain is hosted on 
 | cloudflare/circl | BSD-3-Clause | Post-quantum and advanced crypto (ML-KEM, ML-DSA, HPKE) in Go | ÆTHER, FABRIC, Firmament Network, VEIL | BSD-3 notice | ✅ |
 | cloudflare/gokey | BSD-3-Clause | Vaultless deterministic password derivation | VEIL</> | BSD-3 notice | ✅ |
 | cloudflare/workers-oauth-provider | MIT | OAuth 2.1 provider on Workers, to secure remote MCP servers | SCALVS.ai, METATRON¹⁰⁰ | MIT | ✅ |
-| cloudflare/security-audit-skill | MIT | Multi-phase security-audit agent skill | :\ARCHITECT\ | MIT | ✅ |
-| anthropics/sandbox-runtime | Apache-2.0 | Filesystem and network sandboxing for agent processes | :\ARCHITECT\ | Keep license; `prepare` script | ✅ |
-| anthropics/claude-agent-sdk-python | MIT | Agent SDK (Claude as provider) | SCALVS.ai, :\ARCHITECT\ | MIT | ✅ |
+| cloudflare/security-audit-skill | MIT | Multi-phase security-audit agent skill | /CNDCTR/ | MIT | ✅ |
+| anthropics/sandbox-runtime | Apache-2.0 | Filesystem and network sandboxing for agent processes | /CNDCTR/ | Keep license; `prepare` script | ✅ |
+| anthropics/claude-agent-sdk-python | MIT | Agent SDK (Claude as provider) | SCALVS.ai, /CNDCTR/ | MIT | ✅ |
 | anthropics/claude-code-security-review | MIT | AI security-review GitHub Action | All InfinitumCorp repos | MIT | ✅ |
 | anthropics/claude-quickstarts | MIT | Agent / computer-use / support starters | SCALVS.ai, +SPCTR | MIT | ✅ |
 | anthropics/skills, claude-code, courses | **No license / custom** | — | — | All rights reserved | 🚫 |
@@ -237,4 +237,4 @@ Stack rule for anything built from this list: every product domain is hosted on 
 | vercel/ai, vercel/chatbot | NOASSERTION (custom text) | — | — | Read the license before use | ⚠️ |
 | palantir/aip-community-registry | No root LICENSE on main (GitHub label says Apache-2.0) | — | — | Unverified, so treat as do-not-copy | 🚫 |
 
-Not cloned (large) but permissive and worth adding as dependencies: `microsoft/onnxruntime` (MIT, edge inference), `microsoft/monaco-editor` (MIT, editor for :\ARCHITECT\), `facebookresearch/faiss` (MIT, vector search), `huggingface/transformers.js` (Apache-2.0, in-browser models), `huggingface/lerobot` (Apache-2.0, robot learning for SLUG/DAEMON), `google/or-tools` (Apache-2.0, routing for DAEMON/POLLEN missions), `google/gvisor` (Apache-2.0, container sandbox), `cloudflare/cloudflared` (Apache-2.0, tunnels).
+Not cloned (large) but permissive and worth adding as dependencies: `microsoft/onnxruntime` (MIT, edge inference), `microsoft/monaco-editor` (MIT, editor for /CNDCTR/), `facebookresearch/faiss` (MIT, vector search), `huggingface/transformers.js` (Apache-2.0, in-browser models), `huggingface/lerobot` (Apache-2.0, robot learning for SLUG/DAEMON), `google/or-tools` (Apache-2.0, routing for DAEMON/POLLEN missions), `google/gvisor` (Apache-2.0, container sandbox), `cloudflare/cloudflared` (Apache-2.0, tunnels).

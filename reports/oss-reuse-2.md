@@ -132,8 +132,8 @@ privacy, monitoring, and admin access to nodes.
 | [nats-io/nats-server](https://github.com/nats-io/nats-server) | Apache-2.0 | 21.0k | Fast messaging between services | Cumulus, FABRIC, ODIN° | ✅ |
 | [ollama/ollama](https://github.com/ollama/ollama) / [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | MIT | 186k / 134k | Run open models locally or air-gapped | SCALVS.ai, ODIN°, #THRONE | ✅ |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | Apache-2.0 | 96.6k | High-throughput model serving | Cumulus://Cloud | ✅ |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | MIT outside `enterprise/` | 63.0k | One API in front of many model providers | :\ARCHITECT\, SCALVS.ai | ⚠️ |
-| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | MIT | 135k | Whiteboard component. tldraw has its own license: 🚫 | METATRON¹⁰⁰, :\ARCHITECT\ | ✅ |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | MIT outside `enterprise/` | 63.0k | One API in front of many model providers | /CNDCTR/, SCALVS.ai | ⚠️ |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | MIT | 135k | Whiteboard component. tldraw has its own license: 🚫 | METATRON¹⁰⁰, /CNDCTR/ | ✅ |
 | [resend/react-email](https://github.com/resend/react-email) | MIT | 19.9k | Build transactional emails in React | All | ✅ |
 | [novuhq/novu](https://github.com/novuhq/novu) | MIT outside `enterprise/` | 40.3k | Notifications (email, SMS, push, in-app) | All | ⚠️ |
 | Don't use | — | — | libsignal (AGPL), Vaultwarden (AGPL), Bitwarden server (custom), Grafana / OpenObserve (AGPL), Sentry (FSL), HashiCorp Vault (BUSL), MinIO / Garage (AGPL), Zitadel (AGPL), tldraw (custom) | — | 🚫 |

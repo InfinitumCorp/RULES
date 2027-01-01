@@ -42,7 +42,7 @@ See [`brand/infinitum.css`](brand/infinitum.css) for the shared stylesheet.
 
 ## 4. Wordmarks and ™
 
-- **Every product name is written exactly as its wordmark**, including the symbols. See [`brand/wordmarks.md`](brand/wordmarks.md) for the full list: `:\ARCHITECT\`, `SCALVS.ai`, `ÆTHER`, `E(O)N`, `VEIL</>`, `>_ARGUS`, `ei·det·ic`, `[HRVST]`, `METATRON¹⁰⁰`, `+SPCTR`, `#THRONE`, `Cumulus://Cloud`, `ODIN°` and the rest.
+- **Every product name is written exactly as its wordmark**, including the symbols. See [`brand/wordmarks.md`](brand/wordmarks.md) for the full list: `/CNDCTR/`, `SCALVS.ai`, `ÆTHER`, `E(O)N`, `VEIL</>`, `>_ARGUS`, `ei·det·ic`, `[HRVST]`, `METATRON¹⁰⁰`, `+SPCTR`, `#THRONE`, `Cumulus://Cloud`, `ODIN°` and the rest.
 - **Every wordmark carries ™** in headings, product rows, navigation lists and the footer.
 - The slogan **"AI-powered. Blockchain-governed."** carries ™ wherever it appears as a tagline.
 - **™ markup** is always `<sup class="tm">™</sup>`, placed directly after the wordmark with no space.
@@ -86,7 +86,7 @@ The stack for every product:
 
 | Domain | Product |
 |---|---|
-| `rchtch.app` | `:\ARCHITECT\` |
+| `rchtch.app` | `/CNDCTR/` |
 | `scalvs.app` | `SCALVS.ai` |
 | `cumuluscloud.app` | `Cumulus://Cloud` (exchange and mail) |
 | `firmwallet.app` | `FIRM Wallet` |
